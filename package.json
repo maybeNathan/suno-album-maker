@@ -1,0 +1,28 @@
+{
+  "name": "suno-album-maker",
+  "version": "1.0.0",
+  "description": "Create entire albums using SUNO AI with Claude-generated prompts",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "album": "tsx src/index.ts"
+  },
+  "keywords": ["suno", "ai", "music", "album", "claude"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "inquirer": "^12.3.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
